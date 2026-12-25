@@ -40,7 +40,7 @@ in
   "vaultwarden-token.age".publicKeys = server;
   "wireguard.age".publicKeys = personal;
   "znc.nix.age".publicKeys = server;
-  "linx.age".publicKeys = personal;
+  "linx.age".publicKeys = personal ++ server;
 
   "syncthing-Wired-cert.age".publicKeys = personal;
   "syncthing-Wired-key.age".publicKeys = personal;
